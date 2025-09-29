@@ -137,3 +137,8 @@ button:hover {
     padding: 0.9rem;
   }
 }
+
+html, body {
+  overflow: hidden;
+  height: 100%;
+}
